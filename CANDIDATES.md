@@ -38,3 +38,6 @@ specific impulse buy or forgotten subscription; (2) joke lands, setup+sting;
   tip), power (double fold: wallet folds under pressure, owner folds for
   70% off — one concrete twist, fresh, not empty/swiped stock).
   186 chars, inside the 199 gate.
+
+## Re-gate (rebuild session, after open)
+Winner #20 re-checked criterion-by-criterion in order: (1) stars + $19/2:03 a.m. impulse + $14.99/mo forgotten subscription; (2) fold sting lands; (3) tired fond voice via $5 tip; (4) six concrete numbers; (5) fresh, warm. 186/199 chars. Kept unchanged.
