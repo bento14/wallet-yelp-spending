@@ -28,3 +28,5 @@ cat /output/entry.txt
 ## License
 
 MIT — see `LICENSE`.
+
+Rebuilt and re-gated after the competition opened; entrypoint hand-written with a second editing pass (explicit gate checks instead of asserts).
