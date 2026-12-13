@@ -8,13 +8,16 @@ Entry for the Make.fun bounty "Your Wallet's One-Line Yelp Review of Your
 Spending"
 ([bounty page](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)).
 
-## The line
+## The line (v2)
 
-> ★★☆☆☆ He tips the barista $5, then puts a $19 phone stand on a payment plan at 2:03 a.m.; his $14.99/mo gym app hasn't seen him since spring. I fold under pressure; he folds for 70% off.
+> ★★☆☆☆ Wallet, regular unfortunately: he haggles $2 off spinach, tips $9 for midnight soup across the street, and pays $11.99/mo for meditation unopened since March. I admire the drama; I fund it.
 
-One line, 186 characters: the rating, the fond beat (the $5 tip), the
-2:03 a.m. impulse buy, the forgotten subscription, and the sting — the
-wallet folds under pressure, the owner folds for 70% off.
+One line, 195 characters: the rating, the reviewer introducing itself as
+a regular, unfortunately — then the contrast ($2 spinach haggle against
+a $9 midnight soup tip), the forgotten subscription, and the sting: the
+wallet admires the drama and funds it. v2 replaces v1 after its rank
+dropped between blind rounds; see `CANDIDATES.md` for the 25 drafted
+lines and the criterion-by-criterion gate against v1.
 
 ## How it works
 
@@ -28,5 +31,3 @@ cat /output/entry.txt
 ## License
 
 MIT — see `LICENSE`.
-
-Rebuilt and re-gated after the competition opened; entrypoint hand-written with a second editing pass (explicit gate checks instead of asserts).
